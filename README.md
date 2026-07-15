@@ -193,6 +193,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [Toad](https://github.com/batrachianai/toad) A unified interface for AI
 - [toolui](https://github.com/jinek/ToolUI) Dotnet core application to manage installed nuget tools
 - [tokui](https://github.com/zdyxry/tokui) An interactive TUI for visualizing code statistics from tokei.
+- [Tura](https://github.com/Tura-AI/tura) Local-first open-source coding agent with a multi-session TUI, macro command execution, and OpenAI-compatible or local model support
 - [Twig](https://github.com/workdone0/twig) Terminal UI for interactively exploring JSON and YAML files.
 - [serie](https://github.com/lusingander/serie) A rich git commit graph
 - [soft-serve](https://github.com/charmbracelet/soft-serve) A tasty, self-hostable Git server for the command lineicecream
